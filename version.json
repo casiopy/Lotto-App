@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7",
-  "apk": "LottoManager-1.7.apk",
-  "notes": "사진(QR·마킹 용지)으로 내 번호 추가, 토요일 21:10 결과 알림, 당첨번호 자동 불러오기, 앱 내 업데이트"
+  "versionCode": 12,
+  "versionName": "2.0",
+  "apk": "LottoManager-2.0.apk",
+  "notes": "내 번호를 실제 로또 용지 모양(5게임씩)으로 가로 화면에서 보기"
 }
